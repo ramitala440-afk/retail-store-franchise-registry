@@ -1,0 +1,1 @@
+# retail-store-franchise-registry
